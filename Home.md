@@ -12,7 +12,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
    High-level design, module breakdown, and how the macros work under the hood.
 3. [[API Reference](https://github.com/mbannour/MongoScala3Codec/wiki/API%E2%80%90Reference)](API-Reference)
    Detailed descriptions of all public classes, objects, and methods.
-4. [[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides)
+4. [[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/How%E2%80%90To-Guides)](How-To-Guides)
    Step-by-step tutorials for common tasks:
 
    * [[Generating Case-Class Codecs](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides/CaseClass-Codecs)
