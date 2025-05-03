@@ -6,11 +6,11 @@ Welcome to the **MongoScala3Codec How-To Guides**! This page walks you through c
 
 ## 📋 Table of Contents
 
-1. [[Generating Case-Class Codecs]](#1️⃣-generating-case-class-codecs)
-2. [[Handling Scala Enumeration Fields]](#2️⃣-handling-scala-enumeration-fields)
-3. [[Building a Centralized Codec Registry]](#3️⃣-building-a-centralized-codec-registry)
-4. [[Using Custom Value Class Codecs](#4️⃣-using-custom-value-class-codecs)
-5. [[Attaching Codecs Across Multiple Databases]](#5️⃣-attaching-codecs-across-multiple-databases)
+1. [Generating Case-Class Codecs](#1️⃣-generating-case-class-codecs)
+2. [Handling Scala Enumeration Fields](#2️⃣-handling-scala-enumeration-fields)
+3. [Building a Centralized Codec Registry](#3️⃣-building-a-centralized-codec-registry)
+4. [Using Custom Value Class Codecs](#4️⃣-using-custom-value-class-codecs)
+5. [Attaching Codecs Across Multiple Databases](#5️⃣-attaching-codecs-across-multiple-databases)
 
 ---
 
