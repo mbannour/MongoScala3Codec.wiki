@@ -16,8 +16,6 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
    Step-by-step tutorials for common tasks.
 5. [[Design Decisions](https://github.com/mbannour/MongoScala3Codec/wiki/How%E2%80%90To-Guides)](Design-Decisions)
    Rationale behind major design choices and trade-offs.
-6. [[FAQ](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](FAQ)
-   Answers to frequently asked questions.
 7. [[Contributing](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Contributing)
    Guidelines for reporting issues, submitting pull requests, and coding standards.
 
