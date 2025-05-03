@@ -1,18 +1,18 @@
 # Getting Started
 
-> Quickstart guide to installing and using MongoScala3Codec in your Scala 3 project.
+Welcome to **MongoScala3Codec** — this guide will help you set up and use the library step by step, even if you’re a beginner.
 
 ---
 
-## 1. Installation
+## 📦 1. Install the Library
 
-Add the library to your `build.sbt`:
+In your `build.sbt`:
 
 ```scala
 libraryDependencies += "io.github.mbannour" %% "mongoscala3codec" % "0.0.2"
 ```
 
-Ensure you’re using **Scala 3.0+**:
+✅ **Note:** You need **Scala 3.0 or higher**:
 
 ```scala
 scalaVersion := "3.1.3"
@@ -20,14 +20,15 @@ scalaVersion := "3.1.3"
 
 ---
 
-## 2. Define Your Model
+## 🏗 2. Define Your Models
 
-Create a simple case class for which you want BSON serialization:
+Create your case classes — for example:
 
 ```scala
 import org.bson.types.ObjectId
 
 case class Address(street: String, city: String, zip: Int)
+
 case class Person(
   _id: ObjectId,
   name: String,
@@ -38,84 +39,102 @@ case class Person(
 
 ---
 
-## 3. Generate & Register Codecs
+## ⚙️ 3. Set Up Codecs
 
-Instead of configuring codecs in individual companions, centralize all codec providers and raw codecs in one place.
+Instead of scattering codec definitions everywhere, let’s **centralize** them in one place.
+
+Create a file like:
 
 ```scala
 import org.bson.codecs.configuration.{CodecRegistries, CodecRegistry}
 import org.mongodb.scala.MongoClient
 import io.github.mbannour.mongo.codecs.CodecProviderMacro
 
-object DomainCodecs {
-  // 1. Start with the driver’s default registry
-  private val base: CodecRegistry = MongoClient.DEFAULT_CODEC_REGISTRY
+object DomainCodecs:
 
-  // 2. Macro-generated providers for case classes
-  private val providers = Seq(
+  private val baseRegistry: CodecRegistry = MongoClient.DEFAULT_CODEC_REGISTRY
+
+  private val caseClassProviders = Seq(
     CodecProviderMacro.createCodecProviderEncodeNone[Address],
     CodecProviderMacro.createCodecProviderEncodeNone[Person]
   )
 
-  // 3. Custom raw codecs (value classes, date fields, etc.)
   private val rawCodecs = Seq(
     EmployeeId.dealerIdBsonCodec,
     DateField.dateFieldCodec
   )
 
-  /**
-   * Unified registry: defaults + case-class providers + raw codecs
-   */
   val registry: CodecRegistry = CodecRegistries.fromRegistries(
-    base,
-    CodecRegistries.fromProviders(providers*),
+    baseRegistry,
+    CodecRegistries.fromProviders(caseClassProviders*),
     CodecRegistries.fromCodecs(rawCodecs*)
   )
 
-  /**
-   * Extension method for easy database creation with our codecs
-   */
   extension (client: MongoClient)
     def withDomainCodecs(dbName: String) =
       client.getDatabase(dbName).withCodecRegistry(registry)
-}
+end DomainCodecs
 ```
 
-This pattern:
+✅ **What this gives you:**
 
-1. Registers `Address` and `Person` codecs via macros (omitting `None` fields).
-2. Registers any additional raw codecs you have.
-3. Leverages an extension method for a concise DSL.
+* Ready-to-use codecs for your models.
+* Easy-to-attach registry via extension methods.
+* Clean separation of codec setup.
 
-## 4. Attach the Registry & Use the Collection
+---
 
-Attach the Registry & Use the Collection Attach the Registry & Use the Collection Use the Collection
-
-Perform standard operations without extra marshalling boilerplate:
+## 🔌 4. Connect to MongoDB and Use Collections
 
 ```scala
-import org.mongodb.scala.bson.collection.immutable.Document
+import DomainCodecs.*
+import org.mongodb.scala.MongoClient
 import com.mongodb.client.model.Filters
 import scala.concurrent.ExecutionContext.Implicits.global
+import org.bson.types.ObjectId
 
-val coll = database.getCollection[Person]("people")
+val client   = MongoClient("mongodb://localhost:27017")
+val database = client.withDomainCodecs("mydb")
+val people   = database.getCollection[Person]("people")
 
-// Insert
+// Insert a document
 val alice = Person(ObjectId(), "Alice", 30, Some(Address("1 St", "Town", 12345)))
-coll.insertOne(alice).toFuture().foreach(_ => println("Inserted!"))
+people.insertOne(alice).toFuture().foreach(_ => println("Inserted!"))
 
-// Query
-coll.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
+// Query a document
+people.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
   println(s"Found: $p")
 }
 ```
 
+✅ **No manual BSON conversion required** — the codecs handle everything!
+
 ---
 
-## 5. Next Steps
+## 🚀 5. What’s Next?
 
-* Explore [[How-To Guides](https://](How-To-Guides) for advanced scenarios.
-* Learn about [[Handling Scala Enums](https://)](How-To-Guides/Enumeration-Support).
-* Dive into the [[API Reference](https://)](API-Reference) for customization points.
+* **[[How-To Guides](https://chatgpt.com/c/How-To-Guides)](How-To-Guides)** → Step-by-step tutorials for advanced use cases.
+* **[[Handling Scala Enumerations](https://chatgpt.com/c/How-To-Guides/Enumeration-Support)](How-To-Guides/Enumeration-Support)** → Work with Scala Enums.
+* **[[API Reference](https://chatgpt.com/c/API-Reference)](API-Reference)** → See all available classes, methods, and configuration options.
 
-*Last updated: 2025-05-03*
+---
+
+## 🔗 Important Notes
+
+✅ **Works with:**
+
+* The MongoDB Scala Driver (`org.mongodb.scala`)
+* The MongoDB Scala Reactive Streams Driver (Scala 3 compatible)
+
+✅ **Special Feature:**
+
+* Use `ScalaEnumerationCodecProvider` to easily handle Scala `Enumeration` types:
+
+```scala
+val priorityEnumProvider = ScalaEnumerationCodecProvider(Priority)
+```
+
+---
+
+If you want, I can also write the **How-To Guides** or **API Reference** wiki pages for you.
+Would you like me to prepare those next? Let me know! ✨
