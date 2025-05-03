@@ -59,16 +59,13 @@ object DomainCodecs:
     CodecProviderMacro.createCodecProviderEncodeNone[Person]
   )
 
-  private val rawCodecs = Seq(
-    EmployeeId.dealerIdBsonCodec,
-    DateField.dateFieldCodec
-  )
 
   val registry: CodecRegistry = CodecRegistries.fromRegistries(
     baseRegistry,
-    CodecRegistries.fromProviders(caseClassProviders*),
-    CodecRegistries.fromCodecs(rawCodecs*)
+    CodecRegistries.fromProviders(caseClassProviders*)
   )
+
+  given CodecRegistry = registry
 
   extension (client: MongoClient)
     def withDomainCodecs(dbName: String) =
@@ -125,14 +122,6 @@ people.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
 
 * The MongoDB Scala Driver (`org.mongodb.scala`)
 * The MongoDB Scala Reactive Streams Driver (Scala 3 compatible)
-
-✅ **Special Feature:**
-
-* Use `ScalaEnumerationCodecProvider` to easily handle Scala `Enumeration` types:
-
-```scala
-val priorityEnumProvider = ScalaEnumerationCodecProvider(Priority)
-```
 
 ---
 
