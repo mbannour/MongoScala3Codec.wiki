@@ -6,11 +6,11 @@ Welcome to the **MongoScala3Codec How-To Guides**! This page walks you through c
 
 ## 📋 Table of Contents
 
-1. [[Generating Case-Class Codecs](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#generating-case-class-codecs)](#generating-case-class-codecs)
-2. [[Handling Scala Enumeration Fields](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#handling-scala-enumeration-fields)](#handling-scala-enumeration-fields)
-3. [[Building a Centralized Codec Registry](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#building-a-centralized-codec-registry)](#building-a-centralized-codec-registry)
-4. [[Using Custom Value Class Codecs](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#using-custom-value-class-codecs)](#using-custom-value-class-codecs)
-5. [[Attaching Codecs Across Multiple Databases](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#attaching-codecs-across-multiple-databases)](#attaching-codecs-across-multiple-databases)
+1. [[Generating Case-Class Codecs](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#1%EF%B8%8F%E2%83%A3-generating-case-class-codecs)](#1️⃣-generating-case-class-codecs)
+2. [[Handling Scala Enumeration Fields](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#2%EF%B8%8F%E2%83%A3-handling-scala-enumeration-fields)](#2️⃣-handling-scala-enumeration-fields)
+3. [[Building a Centralized Codec Registry](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#3%EF%B8%8F%E2%83%A3-building-a-centralized-codec-registry)](#3️⃣-building-a-centralized-codec-registry)
+4. [[Using Custom Value Class Codecs](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#4%EF%B8%8F%E2%83%A3-using-custom-value-class-codecs)](#4️⃣-using-custom-value-class-codecs)
+5. [[Attaching Codecs Across Multiple Databases](https://chatgpt.com/c/6815d452-9fb0-8000-b5f3-7736d2587c6b?model=gpt-4o#5%EF%B8%8F%E2%83%A3-attaching-codecs-across-multiple-databases)](#5️⃣-attaching-codecs-across-multiple-databases)
 
 ---
 
