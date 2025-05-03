@@ -110,8 +110,8 @@ people.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
 
 ## 🚀 5. What’s Next?
 
-* **[[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/API%E2%80%90Reference)](How-To-Guides)** → Step-by-step tutorials for advanced use cases.
-* **[[API Reference](https://chatgpt.com/c/API-Reference)](API-Reference)** → See all available classes, methods, and configuration options.
+* **[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/API%E2%80%90Reference)** → Step-by-step tutorials for advanced use cases.
+* **[API Reference](https://github.com/mbannour/MongoScala3Codec/wiki/How%E2%80%90To-Guides)** → See all available classes, methods, and configuration options.
 
 ---
 
