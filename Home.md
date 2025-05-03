@@ -6,7 +6,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 
 ## 📚 Table of Contents
 
-1.[Getting Started](Getting-Started)
+1. [[Getting Started]](Getting-Started)
    Quick setup and initial examples to get you up and running.
 2. [[Architecture Overview](https://chatgpt.com/c/Architecture-Overview)](Architecture-Overview)
    High-level design, module breakdown, and how the macros work under the hood.
@@ -29,7 +29,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 ## 📝 How to Use This Wiki
 
 * **Search**: Use the search bar to quickly find keywords or page titles.
-* **Navigation**: Click on any link in the Table of Contents to jump directly to that page.
+* **Navigation**: Click any link in the Table of Contents to jump directly to that page.
 * **Interlinking**: Pages reference each other—follow links to deepen your understanding.
 
 ---
@@ -37,7 +37,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 ## 🛠️ Feedback and Improvements
 
 * If you spot errors or omissions, please open an issue or submit a pull request.
-* For major additions, start a discussion in the Issues tab to gather community input.
+* For major additions or structural changes, start a discussion in the Issues tab to gather community input.
 
 ---
 
