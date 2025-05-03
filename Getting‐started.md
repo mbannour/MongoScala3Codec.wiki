@@ -114,8 +114,8 @@ coll.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
 
 ## 5. Next Steps
 
-* Explore [[How-To Guides](https://chatgpt.com/c/How-To-Guides)](How-To-Guides) for advanced scenarios.
-* Learn about [[Handling Scala Enums](https://chatgpt.com/c/How-To-Guides/Enumeration-Support)](How-To-Guides/Enumeration-Support).
-* Dive into the [[API Reference](https://chatgpt.com/c/API-Reference)](API-Reference) for customization points.
+* Explore [[How-To Guides](https://](How-To-Guides) for advanced scenarios.
+* Learn about [[Handling Scala Enums](https://)](How-To-Guides/Enumeration-Support).
+* Dive into the [[API Reference](https://)](API-Reference) for customization points.
 
 *Last updated: 2025-05-03*
