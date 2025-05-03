@@ -9,7 +9,7 @@ Welcome to **MongoScala3Codec** — this guide will help you set up and use the 
 In your `build.sbt`:
 
 ```scala
-libraryDependencies += "io.github.mbannour" %% "mongoscala3codec" % "0.0.2"
+libraryDependencies += "io.github.mbannour" %% "mongoscala3codec" % "0.0.3"
 ```
 
 ✅ **Note:** You need **Scala 3.0 or higher**:
