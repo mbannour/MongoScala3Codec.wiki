@@ -8,7 +8,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 
 1. [[Getting Started](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)]
    Quick setup and initial examples to get you up and running.
-2. [[Architecture Overview](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Architecture-Overview)
+2. [[Architecture Overview](https://github.com/mbannour/MongoScala3Codec/wiki/Architecture%E2%80%90Overview)]
    High-level design, module breakdown, and how the macros work under the hood.
 3. [[API Reference](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](API-Reference)
    Detailed descriptions of all public classes, objects, and methods.
