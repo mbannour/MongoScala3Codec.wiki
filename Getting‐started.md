@@ -110,8 +110,7 @@ people.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
 
 ## 🚀 5. What’s Next?
 
-* **[[How-To Guides](https://chatgpt.com/c/How-To-Guides)](How-To-Guides)** → Step-by-step tutorials for advanced use cases.
-* **[[Handling Scala Enumerations](https://chatgpt.com/c/How-To-Guides/Enumeration-Support)](How-To-Guides/Enumeration-Support)** → Work with Scala Enums.
+* **[[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/API%E2%80%90Reference)](How-To-Guides)** → Step-by-step tutorials for advanced use cases.
 * **[[API Reference](https://chatgpt.com/c/API-Reference)](API-Reference)** → See all available classes, methods, and configuration options.
 
 ---
