@@ -13,10 +13,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 3. [[API Reference](https://github.com/mbannour/MongoScala3Codec/wiki/API%E2%80%90Reference)](API-Reference)
    Detailed descriptions of all public classes, objects, and methods.
 4. [[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/How%E2%80%90To-Guides)](How-To-Guides)
-   Step-by-step tutorials for common tasks:
-
-   * [[Generating Case-Class Codecs](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides/CaseClass-Codecs)
-   * [[Handling Scala Enums](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides/Enumeration-Support)
+   Step-by-step tutorials for common tasks.
 5. [[Design Decisions](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Design-Decisions)
    Rationale behind major design choices and trade-offs.
 6. [[FAQ](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](FAQ)
