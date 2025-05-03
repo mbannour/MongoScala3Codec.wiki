@@ -6,22 +6,22 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 
 ## 📚 Table of Contents
 
-1. [[Getting Started](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Getting‐started)
+1. [[Getting Started](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)]
    Quick setup and initial examples to get you up and running.
-2. [[Architecture Overview](https://chatgpt.com/c/Architecture-Overview)](Architecture-Overview)
+2. [[Architecture Overview](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Architecture-Overview)
    High-level design, module breakdown, and how the macros work under the hood.
-3. [[API Reference](https://chatgpt.com/c/API-Reference)](API-Reference)
+3. [[API Reference](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](API-Reference)
    Detailed descriptions of all public classes, objects, and methods.
-4. [[How-To Guides](https://chatgpt.com/c/How-To-Guides)](How-To-Guides)
+4. [[How-To Guides](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides)
    Step-by-step tutorials for common tasks:
 
-   * [[Generating Case-Class Codecs](https://chatgpt.com/c/How-To-Guides/CaseClass-Codecs)](How-To-Guides/CaseClass-Codecs)
-   * [[Handling Scala Enums](https://chatgpt.com/c/How-To-Guides/Enumeration-Support)](How-To-Guides/Enumeration-Support)
-5. [[Design Decisions](https://chatgpt.com/c/Design-Decisions)](Design-Decisions)
+   * [[Generating Case-Class Codecs](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides/CaseClass-Codecs)
+   * [[Handling Scala Enums](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](How-To-Guides/Enumeration-Support)
+5. [[Design Decisions](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Design-Decisions)
    Rationale behind major design choices and trade-offs.
-6. [[FAQ](https://chatgpt.com/c/FAQ)](FAQ)
+6. [[FAQ](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](FAQ)
    Answers to frequently asked questions.
-7. [[Contributing](https://chatgpt.com/c/Contributing)](Contributing)
+7. [[Contributing](https://github.com/mbannour/MongoScala3Codec/wiki/Getting%E2%80%90started)](Contributing)
    Guidelines for reporting issues, submitting pull requests, and coding standards.
 
 ---
