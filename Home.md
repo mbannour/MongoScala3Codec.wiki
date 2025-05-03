@@ -6,7 +6,7 @@ Welcome to the **MongoScala3Codec** project documentation! This Wiki serves as t
 
 ## 📚 Table of Contents
 
-1. [[Getting Started](https://chatgpt.c* om/c/Getting-Started)](Getting-Started)
+1.1. [Getting Started](Getting-Started)
    Quick setup and initial examples to get you up and running.
 2. [[Architecture Overview](https://chatgpt.com/c/Architecture-Overview)](Architecture-Overview)
    High-level design, module breakdown, and how the macros work under the hood.
