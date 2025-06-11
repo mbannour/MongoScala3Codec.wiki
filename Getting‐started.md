@@ -122,7 +122,3 @@ people.find(Filters.equal("name", "Alice")).first().toFuture().foreach { p =>
 * The MongoDB Scala Driver (`org.mongodb.scala`)
 * The MongoDB Scala Reactive Streams Driver (Scala 3 compatible)
 
----
-
-If you want, I can also write the **How-To Guides** or **API Reference** wiki pages for you.
-Would you like me to prepare those next? Let me know! ✨
