@@ -71,15 +71,3 @@ While not part of the core library, you might document how to build a shared `Do
 * Easy reuse across multiple databases.
 * Cleaner app code.
 
----
-
-## 🔒 Internal Components (For Contributors Only)
-
-🚫 Not part of the public API:
-
-* `CaseClassCodecGenerator`
-* `CaseClassBsonWriter`
-* `CaseClassFactory`
-* Mapper internals (`CaseClassMapper`, etc.)
-
-These are internal and may change without notice.
